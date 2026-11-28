@@ -35,6 +35,9 @@ body {
 
 .label { color: var(--muted); font-size: 14px; font-weight: 500; margin: 0 0 10px; }
 
+.credits { margin: -18px 36px 24px; color: var(--muted); font-size: 12px; line-height: 1.6; }
+.credits a { color: inherit; }
+
 /* left: asking */
 .ask { display: flex; flex-direction: column; padding: 26px 24px; border-right: 1px solid var(--line); overflow: hidden; }
 .examples { display: flex; flex-direction: column; gap: 8px; margin-bottom: 18px; }

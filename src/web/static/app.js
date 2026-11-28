@@ -28,7 +28,7 @@ function renderExamples() {
     const b = document.createElement("button");
     b.type = "button";
     b.textContent = q;
-    b.addEventListener("click", () => { $("question").value = q; ask(q); });
+    b.addEventListener("click", () => ask(q));
     return b;
   }));
 }
@@ -220,6 +220,7 @@ function renderBoard(board) {
 // --- asking -----------------------------------------------------------------------------------
 
 async function ask(question) {
+  $("question").value = "";                         // sent: the box is free for the next question
   document.querySelectorAll(".examples button").forEach((b) => b.classList.toggle("active", b.textContent === question));
   $("thread").hidden = false;
   $("asked").textContent = question;
