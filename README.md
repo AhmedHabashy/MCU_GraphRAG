@@ -14,6 +14,12 @@ The pipeline: collect data, build merged tables, extract plot facts and write su
 Code subagents), load the graph into Neo4j, build the search indexes, then ask questions in the
 web app (local, global or DRIFT retrieval, an answer model through OpenRouter).
 
+## Demo
+
+[![Demo of the MCU_GraphRAG web app](docs/demo.gif)](MCU_GraphRAG_demo.mp4)
+
+Click the preview to open the [full video](MCU_GraphRAG_demo.mp4) (33 seconds).
+
 ## Setup
 
 ```powershell
